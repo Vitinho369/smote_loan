@@ -5,3 +5,5 @@ numpy
 imblearn
 matplotlib
 jupyter
+streamlit
+xgboost
